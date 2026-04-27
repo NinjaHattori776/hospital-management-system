@@ -1,0 +1,37 @@
+# Java
+*.class
+*.jar
+out/
+target/
+build/
+
+# IntelliJ / Eclipse
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+# macOS
+.DS_Store
+__MACOSX/
+._*
+.AppleDouble
+
+# Visual Paradigm backups & locks
+*.bak_*
+*.vpp.bak*
+*.vpp.lck
+.*.vpp.lck
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+*.swp
+
+# Temp
+*.tmp
+*.log
